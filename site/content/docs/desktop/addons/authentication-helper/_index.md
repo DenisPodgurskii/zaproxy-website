@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: authhelper
-    version: 0.37.0
+    version: 0.45.0
 ---
 
 # Authentication Helper
@@ -24,16 +24,19 @@ The add-on can be used in various ways:
 The features currently supported are:
 
 
-* [Authentication Tester](/docs/desktop/addons/authentication-helper/auth-tester/)
+* [AI Assisted Authentication](/docs/desktop/addons/authentication-helper/ai-auth/)
+* [Authentication Report (JSON)](/docs/desktop/addons/authentication-helper/auth-report-json/)
 * [Authentication Request Identification](/docs/desktop/addons/authentication-helper/auth-req-id/)
+* [Authentication Tester](/docs/desktop/addons/authentication-helper/auth-tester/)
 * [Auto-Detect Authentication](/docs/desktop/addons/authentication-helper/autodetect-auth/)
+* [Auto-Detect Session Management](/docs/desktop/addons/authentication-helper/autodetect-session/)
+* [Automation Framework Support](/docs/desktop/addons/authentication-helper/automation/)
 * [Browser Based Authentication](/docs/desktop/addons/authentication-helper/browser-auth/)
 * [Client Script Authentication](/docs/desktop/addons/authentication-helper/client-script/)
-* [Session Management Identification](/docs/desktop/addons/authentication-helper/session-mgmt-id/)
-* [Auto-Detect Session Management](/docs/desktop/addons/authentication-helper/autodetect-session/)
 * [Header Based Session Management](/docs/desktop/addons/authentication-helper/session-header/)
+* [OAuth2 Authentication](/docs/desktop/addons/authentication-helper/oauth2-auth/)
+* [Session Management Identification](/docs/desktop/addons/authentication-helper/session-mgmt-id/)
 * [Verification Identification](/docs/desktop/addons/authentication-helper/verification-id/)
-* [Authentication Report (JSON)](/docs/desktop/addons/authentication-helper/auth-report-json/)
 
 
 This add-on does not currently perform any exploring on its own - it relies upon requests being proxied through ZAP

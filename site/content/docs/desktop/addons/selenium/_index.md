@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: selenium
-    version: 15.46.0
+    version: 15.63.0
 ---
 
 # Selenium

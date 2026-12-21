@@ -2,41 +2,61 @@ section: Reverse ClickJacking
 url: https://public-firing-range.appspot.com/reverseclickjacking
 details:
 - path: /multipage/ParameterInFragment/InCallback/WithXFO/
-  result: FAIL
-  rule: 10020
+  score: Fail
+  trend: stable
+  prev: Fail
 - path: /multipage/ParameterInFragment/InCallback/WithoutXFO/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /multipage/ParameterInFragment/OtherParameter/WithXFO/
-  result: FAIL
-  rule: 10020
+  score: Fail
+  trend: stable
+  prev: Fail
 - path: /multipage/ParameterInFragment/OtherParameter/WithoutXFO/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /multipage/ParameterInQuery/InCallback/WithXFO/
-  result: FAIL
-  rule: 10020
+  score: Fail
+  trend: stable
+  prev: Fail
 - path: /multipage/ParameterInQuery/InCallback/WithoutXFO/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /multipage/ParameterInQuery/OtherParameter/WithXFO/
-  result: FAIL
-  rule: 10020
+  score: Fail
+  trend: stable
+  prev: Fail
 - path: /multipage/ParameterInQuery/OtherParameter/WithoutXFO/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /singlepage/ParameterInFragment/InCallback/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /singlepage/ParameterInFragment/OtherParameter/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /singlepage/ParameterInQuery/InCallback/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /singlepage/ParameterInQuery/OtherParameter/
-  result: Pass
   rule: 10020
+  score: Pass
+  trend: stable
+  prev: Pass
 tests: 12
 passes: 8
 fails: 4

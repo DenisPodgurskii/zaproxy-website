@@ -1,6 +1,11 @@
 ---
 
 services:
+  - name: 'Checkmarx DAST'
+    link: https://checkmarx.com/checkmarx-dast/
+    license: 'Commercial'
+    supporter: ZAP Sponsor
+
   - name: "Aikido"
     link: https://www.aikido.dev/
     license: 'Commercial, free option'
@@ -11,10 +16,6 @@ services:
 
   - name: 'Blacklock'
     link: https://blacklock.io/
-    license: 'Commercial'
-
-  - name: 'Checkmarx DAST'
-    link: https://checkmarx.com/checkmarx-dast/
     license: 'Commercial'
 
   - name: 'Cyber Tzar'
@@ -68,7 +69,6 @@ services:
   - name: 'NightVision'
     link: https://www.nightvision.net/
     license: 'Commercial'
-    supporter: ZAP Supporter
 
   - name: 'PatrOwl'
     link: https://patrowl.io/
@@ -114,6 +114,11 @@ services_oss:
     link: https://github.com/banzaicloud/dast-operator
     license: 'Free, open source'
 
+  - name: 'MCP ZAP Server'
+    link: https://github.com/dtkmn/mcp-zap-server
+    license: 'Free, open source'
+    notes: 'MCP integration for agent-assisted ZAP scans and reports.'
+
   - name: 'Ostorlab'
     link: https://github.com/Ostorlab/ostorlab
     license: 'Free, open source'
@@ -128,6 +133,10 @@ services_oss:
 
   - name: 'SecHub'
     link: https://github.com/mercedes-benz/sechub
+    license: 'Free, open source'
+
+  - name: 'ZeroDAST'
+    link: https://github.com/AlphaSudo/zerodast
     license: 'Free, open source'
 
   # OWASP tools, open source, free, commercial tools, alphabetic

@@ -29,8 +29,8 @@ groups:
         link: /faq/
         desc: Frequently Asked Questions 
     
-      - name: 'ZAPping the OWASP Top 10 (2021)'
-        link: /docs/guides/zapping-the-top-10-2021
+      - name: 'ZAPping the OWASP Top 10'
+        link: /docs/guides/zapping-the-top-10/
         desc: a guide mapping Top 10 items to ZAP functionality that can assist IT security personnel
 
   - header: 'In Depth Features'
@@ -38,6 +38,10 @@ groups:
       - name: 'Automate'
         link: /docs/automate/
         desc: the various options for automating ZAP 
+    
+      - name: 'AI Features'
+        link: /docs/ai-features/
+        desc: the AI / LLM features available in ZAP 
     
       - name: 'Authentication Decision Tree'
         link: /docs/authentication/

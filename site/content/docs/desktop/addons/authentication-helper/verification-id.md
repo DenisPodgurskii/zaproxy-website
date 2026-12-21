@@ -2,7 +2,7 @@
 # This page was generated from the add-on.
 title: Verification Request Identification
 type: userguide
-weight: 8
+weight: 14
 ---
 
 # Verification Request Identification

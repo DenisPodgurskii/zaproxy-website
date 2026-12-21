@@ -10,6 +10,9 @@ weight: 3
 This [add-on](/docs/desktop/addons/client-side-integration/) adds a Client Spider which is designed to explore modern web apps more effectively.
 
 
+The Client Spider is now the recommended option for automatically crawling modern web apps,
+as it out performs the older AJAX spider in all known cases.
+
 The Client Spider works in a similar way to the AJAX Spider but it has access to the DOM via the ZAP Browser Extension
 which means that it can find content which the AJAX Spider cannot find.
 
@@ -17,22 +20,13 @@ which means that it can find content which the AJAX Spider cannot find.
 The Client Spider supports all of the authentication options supported by ZAP, and will run any enabled Selenium scripts in the browsers that it launches.
 
 
-While it is still at an early stage we believe it is a more effective approach than the AJAX Spider.
-
-
-We will be focussing on improving the Client Spider and the current plan is for it to supersede the AJAX Spider
-as the recommended way of crawling modern web apps.
-
-
-We would appreciate feedback via the [ZAP User Group](https://groups.google.com/group/zaproxy-users)
-to let us know how effectively it works for you, especially in comparison with the AJAX Spider.
-
-
 The spider can be invoked via:
 
 * Context specific "Attack" menu
 * "Tools / Client Spider" menu item
 * Automation Framework [spiderClient](/docs/desktop/addons/client-side-integration/automation/) job
+
+The default spider options can be set via the [Spider Options](/docs/desktop/addons/client-side-integration/spider-options/) panel.
 
 ### Client Spider dialog
 
@@ -43,14 +37,12 @@ The dialog for starting the Client Spider provides 2 sub tabs:
 This tab allows you to define what the spider will attempt to explore.
 
 
-The Scope Check can be either:
+The Scope Check controls how the spider handles out-of-scope resources — see the [Spider Options](/docs/desktop/addons/client-side-integration/spider-options/) for details.
 
-* `Strict` - enforces that all requests need to be in scope to be accessed.
-* `Flexible` - allows all requests to be accessed. This scope check has the side effect of allowing out of scope domains to be accessed, but not crawled.
 
 #### Options
 
-This tab allows you to define the options that control how the spider works.
+This tab allows you to override the default options that control how the spider works. See the [Spider Options](/docs/desktop/addons/client-side-integration/spider-options/) for a description of each option.
 
 ### Client Spider tab
 

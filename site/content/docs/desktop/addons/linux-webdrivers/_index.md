@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: webdriverlinux
-    version: 190.0.0
+    version: 239.0.0
 ---
 
 # Linux WebDrivers
@@ -14,8 +14,8 @@ cascade:
 
 The Linux WebDrivers add-on provides WebDrivers for the following browsers:
 
-* Chrome - ChromeDriver 146.0.7680.165
-* Firefox - geckodriver 0.36.0
+* Chrome - ChromeDriver 159.0.8154.112
+* Firefox - geckodriver 0.37.1
 
 ## See also
 

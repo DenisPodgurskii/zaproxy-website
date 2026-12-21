@@ -2,11 +2,15 @@ section: Leaked httpOnly cookie
 url: https://public-firing-range.appspot.com/leakedcookie
 details:
 - path: /leakedcookie
-  result: Pass
   rule: 10011
+  score: Pass
+  trend: stable
+  prev: Pass
 - path: /leakedinresource
-  result: Pass
   rule: 10011
+  score: Pass
+  trend: stable
+  prev: Pass
 tests: 2
 passes: 2
 fails: 0

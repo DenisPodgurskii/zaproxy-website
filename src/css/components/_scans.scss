@@ -1,3 +1,9 @@
+.scanResultsTable,
+.SpiderResultsTable {
+  display: block;
+  width: 100% !important;
+}
+
 .scan-result-pass {
   color: green;
 }
@@ -8,4 +14,8 @@
 
 .scan-result-na {
   color: grey;
+}
+
+.scan-result-partial {
+  color: orange;
 }

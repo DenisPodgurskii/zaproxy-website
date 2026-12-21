@@ -9,10 +9,18 @@ It is available online at https://public-firing-range.appspot.com/ and the GitHu
 
 It does not appear to be being actively maintained and some of the tests no longer appear to work with modern browsers. 
 
+Tests which we are sure are no longer valid are marked: "⚠️ No vuln" - if you can prove otherwise then please let us know!
+
 Click on the Sections to see the full set of results, which also link to the online test page and the scan rule which should find the vulnerability.
 
 
 {{< scan-table >}}
+
+  {{< scan-results target= "firingrange" section="address">}}
+
+  {{< scan-results target= "firingrange" section="angular">}}
+
+  {{< scan-results target= "firingrange" section="dom">}}
 
   {{< scan-results target= "firingrange" section="escape">}}
 
@@ -23,6 +31,8 @@ Click on the Sections to see the full set of results, which also link to the onl
   {{< scan-results target= "firingrange" section="remoteinclude">}}
 
   {{< scan-results target= "firingrange" section="reverseclickjacking">}}
+
+  {{< scan-results target= "firingrange" section="urldom">}}
 
   {{< scan-results target= "firingrange" section="leakedcookie">}}
 

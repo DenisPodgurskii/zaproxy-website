@@ -7,7 +7,8 @@ WORKDIR /app
 RUN npm install
 
 COPY .babelrc \
-    .eslintrc.yml \
+    eslint.config.mjs \
+    pagefind.yml \
     .nvmrc \
     postcss.config.js \
     webpack.common.js \

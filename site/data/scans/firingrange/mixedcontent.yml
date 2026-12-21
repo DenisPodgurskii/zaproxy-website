@@ -2,8 +2,10 @@ section: Mixed content
 url: https://public-firing-range.appspot.com/mixedcontent
 details:
 - path: /
-  result: Pass
   rule: 10040
+  score: Pass
+  trend: stable
+  prev: Pass
 tests: 1
 passes: 1
 fails: 0

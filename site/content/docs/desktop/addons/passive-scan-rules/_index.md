@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: pscanrules
-    version: 72.0.0
+    version: 80.0.0
 ---
 
 # Passive Scan Rules
@@ -229,7 +229,15 @@ Alert ID: [10098](/docs/alerts/10098/).
 The Content Security Policy (CSP) passive scan rule parses and analyzes CSP headers and META definitions for potential misconfiguration or weakness. This rule leverages HtmlUnit's [htmlunit-csp](https://github.com/HtmlUnit/htmlunit-csp) library to perform it's parsing and assessment of CSPs.
 
 
-If a response has multiple CSPs they are analyzed individually, as there is no sure way to intersect/merge the policies and further different browsers have varying levels of CSP support and enforcement.
+At a Low threshold it also reports (as informational) a policy which allows WebAssembly compilation via `'wasm-unsafe-eval'` without allowing `'unsafe-eval'`.
+
+
+Browsers handle commas in the content of a CSP META definition differently:
+Chromium based browsers (and, it is believed, Safari) split it on commas into separate policies, while Firefox treats it as a single policy.
+The rule follows the Chromium behavior, analyzing each comma separated member as a policy of its own, and notes in the alerts' other info when a META definition contained commas.
+
+
+If a response has multiple Content-Security-Policy headers or CSP META definitions, they are analyzed together using browser-style intersection: a resource is allowed only if every policy allows it.
 
 
 Latest code: [ContentSecurityPolicyScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ContentSecurityPolicyScanRule.java)
@@ -348,10 +356,7 @@ Alert ID: [10024](/docs/alerts/10024/).
 Identifies the existence of sensitive details within the Referrer header field of HTTP requests (this may include parameters, document names, directory names, etc.).
 
 
-Note: In the case of suspected credit card identifiers in the Referrer value, the potential credit card numbers are looked up against a Bank Identification
-Number List (BINList). If a match is found the alert is raised at High confidence and additional details are added to the 'Other Information' field in the alert,
-otherwise the alerts will have Medium confidence.
-See: [binlist-data](https://github.com/iannuttall/binlist-data) for more information.
+Note: For suspected credit card values see the [Common Library](/docs/desktop/addons/common-library/) add-on help (BIN List).
 
 
 Latest code: [InformationDisclosureReferrerScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureReferrerScanRule.java)
@@ -430,7 +435,7 @@ Alert ID: [10040](/docs/alerts/10040/).
 ## Modern Web Application {#id-10109}
 
 This raises an informational alert if a site appears to be a modern web application.  
-It does not indicate any potential vulnerabilities but it could indicate that the ajax spider might be more effective at exploring this site compared to the traditional spider.
+It does not indicate any potential vulnerabilities but it could indicate that the modern spider might be more effective at exploring this site compared to the traditional spider.
 
 
 Latest code: [ModernAppDetectionScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ModernAppDetectionScanRule.java)
@@ -466,10 +471,7 @@ At MEDIUM and HIGH threshold, the following content types are evaluated:
 Image and CSS files are always ignored. Every other content type is evaluated at LOW threshold. Additionally at LOW threshold the entire HTML response is evaluated.
 
 
-Note: In the case of suspected credit card values, the potential credit card numbers are looked up against a Bank Identification Number List
-(BINList). If a match is found the alert is raised at High confidence and additional details are added to the 'Other Information' field in the
-alert, otherwise the alerts will have Medium confidence.
-See: [binlist-data](https://github.com/iannuttall/binlist-data) for more information.
+Note: For suspected credit card values see the [Common Library](/docs/desktop/addons/common-library/) add-on help (BIN List).
 
 
 Latest code: [PiiScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/PiiScanRule.java)
@@ -552,6 +554,28 @@ Latest code: [XPoweredByHeaderInfoLeakScanRule.java](https://github.com/zaproxy/
 
 
 Alert ID: [10037](/docs/alerts/10037/).
+
+## Server Side Technology Version with Known Vulnerabilities {#id-20020}
+
+This checks response headers (typically "X-Powered-By" and "Server") for disclosed versions of server side technologies and compares them against lists of known vulnerabilities (CVEs) in those technologies, not in their extensions or plugins.  
+Each technology has its own alert type, which is only raised when that technology is enabled in the context the message belongs to (all are by default). One alert is raised per site, technology and disclosed version, with a risk based on the most severe vulnerability which applies, the vulnerabilities which apply listed by severity in the other info, and references linking to the details of each in the help. When the disclosed version is incomplete (e.g. "PHP/8.1" rather than "PHP/8.1.2") the vulnerabilities of every release with that version are listed, but as the version does not say which of them have been fixed a separate alert type is raised, at low risk and low confidence. The confidence is also lowered when the version is only assumed to be affected (for PHP, when it is older than any version listed in the advisories; for Apache HTTP Server, when the project lists it as only possibly affected; for nginx, when the issue only affects Windows), or when it appears to be a distribution package (e.g. "Apache/2.4.58 (Ubuntu)" or "PHP/7.4.3-4ubuntu2.19"), as distributions usually backport security fixes without changing the version.  
+The lists of known vulnerabilities are bundled with the add-on and updated with each release.
+
+
+Alert types:
+
+* **20020-1: PHP Version with Known Vulnerabilities** - detects versions such as "PHP/8.1.2". The known vulnerabilities are generated from the [php-src security advisories](https://github.com/php/php-src/security/advisories), and are detailed in the [PHP Known Vulnerabilities](/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/) help page.
+* **20020-2: PHP Version with Possible Known Vulnerabilities** - raised instead of 20020-1 when the version is incomplete, e.g. "PHP/8.1".
+* **20020-3: Apache HTTP Server Version with Known Vulnerabilities** - detects versions such as "Apache/2.4.58" in the "Server" header. The known vulnerabilities are generated from the [Apache HTTP Server project's CVE records](https://httpd.apache.org/security/), and are detailed in the [Apache HTTP Server Known Vulnerabilities](/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/) help page.
+* **20020-4: Apache HTTP Server Version with Possible Known Vulnerabilities** - raised instead of 20020-3 when the version is incomplete, e.g. "Apache/2.4".
+* **20020-5: nginx Version with Known Vulnerabilities** - detects versions such as "nginx/1.25.3" in the "Server" header. The known vulnerabilities are generated from the [nginx security advisories](https://nginx.org/en/security_advisories.html) and their CVE records, and are detailed in the [nginx Known Vulnerabilities](/docs/desktop/addons/passive-scan-rules/nginx-known-vulnerabilities/) help page.
+* **20020-6: nginx Version with Possible Known Vulnerabilities** - raised instead of 20020-5 when the version is incomplete, e.g. "nginx/1.25".
+
+
+Latest code: [ServerSideVersionScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ServerSideVersionScanRule.java)
+
+
+Alert ID: [20020](/docs/alerts/20020/).
 
 ## Session ID in URL Rewrite {#id-3}
 

@@ -1,29 +1,1334 @@
+API_2023_API1:
+  link: https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/
+
+API_2023_API10:
+  link: https://api-security.owasp.org/editions/2023/en/0xaa-unsafe-consumption-of-apis/
+
+API_2023_API4:
+  link: https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/
+
+API_2023_API6:
+  link: https://api-security.owasp.org/editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows/
+
+API_2023_API8:
+  link: https://api-security.owasp.org/editions/2023/en/0xa8-security-misconfiguration/
+
+API_2023_API9:
+  link: https://api-security.owasp.org/editions/2023/en/0xa9-improper-inventory-management/
+
 CUSTOM_PAYLOADS:
   link: 
 
+CVE-1999-1199:
+  link: https://nvd.nist.gov/vuln/detail/cve-1999-1199
+
+CVE-2000-0505:
+  link: https://nvd.nist.gov/vuln/detail/cve-2000-0505
+
+CVE-2000-0913:
+  link: https://nvd.nist.gov/vuln/detail/cve-2000-0913
+
+CVE-2000-1204:
+  link: https://nvd.nist.gov/vuln/detail/cve-2000-1204
+
+CVE-2000-1205:
+  link: https://nvd.nist.gov/vuln/detail/cve-2000-1205
+
+CVE-2000-1206:
+  link: https://nvd.nist.gov/vuln/detail/cve-2000-1206
+
+CVE-2001-0729:
+  link: https://nvd.nist.gov/vuln/detail/cve-2001-0729
+
+CVE-2001-0730:
+  link: https://nvd.nist.gov/vuln/detail/cve-2001-0730
+
+CVE-2001-0731:
+  link: https://nvd.nist.gov/vuln/detail/cve-2001-0731
+
+CVE-2001-0925:
+  link: https://nvd.nist.gov/vuln/detail/cve-2001-0925
+
+CVE-2001-1342:
+  link: https://nvd.nist.gov/vuln/detail/cve-2001-1342
+
+CVE-2002-0061:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0061
+
+CVE-2002-0392:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0392
+
+CVE-2002-0654:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0654
+
+CVE-2002-0661:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0661
+
+CVE-2002-0839:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0839
+
+CVE-2002-0840:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0840
+
+CVE-2002-0843:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-0843
+
+CVE-2002-1156:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-1156
+
+CVE-2002-1592:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-1592
+
+CVE-2002-1593:
+  link: https://nvd.nist.gov/vuln/detail/cve-2002-1593
+
+CVE-2003-0016:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0016
+
+CVE-2003-0017:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0017
+
+CVE-2003-0020:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0020
+
+CVE-2003-0083:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0083
+
+CVE-2003-0132:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0132
+
+CVE-2003-0134:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0134
+
+CVE-2003-0189:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0189
+
+CVE-2003-0192:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0192
+
+CVE-2003-0245:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0245
+
+CVE-2003-0253:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0253
+
+CVE-2003-0254:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0254
+
+CVE-2003-0460:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0460
+
+CVE-2003-0542:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0542
+
+CVE-2003-0789:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0789
+
+CVE-2003-0987:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0987
+
+CVE-2003-0993:
+  link: https://nvd.nist.gov/vuln/detail/cve-2003-0993
+
+CVE-2004-0113:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0113
+
+CVE-2004-0174:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0174
+
+CVE-2004-0488:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0488
+
+CVE-2004-0492:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0492
+
+CVE-2004-0493:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0493
+
+CVE-2004-0747:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0747
+
+CVE-2004-0748:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0748
+
+CVE-2004-0751:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0751
+
+CVE-2004-0786:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0786
+
+CVE-2004-0809:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0809
+
+CVE-2004-0811:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0811
+
+CVE-2004-0885:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0885
+
+CVE-2004-0940:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0940
+
+CVE-2004-0942:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-0942
+
+CVE-2004-1834:
+  link: https://nvd.nist.gov/vuln/detail/cve-2004-1834
+
+CVE-2005-1268:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-1268
+
+CVE-2005-2088:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-2088
+
+CVE-2005-2491:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-2491
+
+CVE-2005-2700:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-2700
+
+CVE-2005-2728:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-2728
+
+CVE-2005-2970:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-2970
+
+CVE-2005-3352:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-3352
+
+CVE-2005-3357:
+  link: https://nvd.nist.gov/vuln/detail/cve-2005-3357
+
+CVE-2006-20001:
+  link: https://nvd.nist.gov/vuln/detail/cve-2006-20001
+
+CVE-2006-3747:
+  link: https://nvd.nist.gov/vuln/detail/cve-2006-3747
+
+CVE-2006-3918:
+  link: https://nvd.nist.gov/vuln/detail/cve-2006-3918
+
+CVE-2006-5752:
+  link: https://nvd.nist.gov/vuln/detail/cve-2006-5752
+
+CVE-2007-1862:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-1862
+
+CVE-2007-1863:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-1863
+
+CVE-2007-3304:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-3304
+
+CVE-2007-3847:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-3847
+
+CVE-2007-5000:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-5000
+
+CVE-2007-6388:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-6388
+
+CVE-2007-6420:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-6420
+
+CVE-2007-6421:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-6421
+
+CVE-2007-6422:
+  link: https://nvd.nist.gov/vuln/detail/cve-2007-6422
+
+CVE-2008-0005:
+  link: https://nvd.nist.gov/vuln/detail/cve-2008-0005
+
+CVE-2008-0456:
+  link: https://nvd.nist.gov/vuln/detail/cve-2008-0456
+
+CVE-2008-2364:
+  link: https://nvd.nist.gov/vuln/detail/cve-2008-2364
+
+CVE-2008-2939:
+  link: https://nvd.nist.gov/vuln/detail/cve-2008-2939
+
+CVE-2009-0023:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-0023
+
+CVE-2009-1191:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1191
+
+CVE-2009-1195:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1195
+
+CVE-2009-1890:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1890
+
+CVE-2009-1891:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1891
+
+CVE-2009-1955:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1955
+
+CVE-2009-1956:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-1956
+
+CVE-2009-2412:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-2412
+
+CVE-2009-2629:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-2629
+
+CVE-2009-2699:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-2699
+
+CVE-2009-3094:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3094
+
+CVE-2009-3095:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3095
+
+CVE-2009-3555:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3555
+
+CVE-2009-3560:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3560
+
+CVE-2009-3720:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3720
+
+CVE-2009-3896:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3896
+
+CVE-2009-3898:
+  link: https://nvd.nist.gov/vuln/detail/cve-2009-3898
+
+CVE-2010-0010:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-0010
+
+CVE-2010-0408:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-0408
+
+CVE-2010-0425:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-0425
+
+CVE-2010-0434:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-0434
+
+CVE-2010-1452:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-1452
+
+CVE-2010-1623:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-1623
+
+CVE-2010-2068:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-2068
+
+CVE-2010-2263:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-2263
+
+CVE-2010-2266:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-2266
+
+CVE-2010-2791:
+  link: https://nvd.nist.gov/vuln/detail/cve-2010-2791
+
+CVE-2011-0419:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-0419
+
+CVE-2011-3192:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-3192
+
+CVE-2011-3348:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-3348
+
+CVE-2011-3368:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-3368
+
+CVE-2011-3607:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-3607
+
+CVE-2011-4315:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-4315
+
+CVE-2011-4317:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-4317
+
+CVE-2011-4963:
+  link: https://nvd.nist.gov/vuln/detail/cve-2011-4963
+
+CVE-2012-0021:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-0021
+
+CVE-2012-0031:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-0031
+
+CVE-2012-0053:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-0053
+
+CVE-2012-0883:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-0883
+
+CVE-2012-1180:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-1180
+
 CVE-2012-1823:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2012-1823
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-1823
+
+CVE-2012-2089:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-2089
+
+CVE-2012-2687:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-2687
+
+CVE-2012-3499:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-3499
+
+CVE-2012-3502:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-3502
+
+CVE-2012-4557:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-4557
+
+CVE-2012-4558:
+  link: https://nvd.nist.gov/vuln/detail/cve-2012-4558
+
+CVE-2013-1862:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-1862
+
+CVE-2013-1896:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-1896
+
+CVE-2013-2028:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-2028
+
+CVE-2013-2070:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-2070
+
+CVE-2013-2249:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-2249
+
+CVE-2013-4352:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-4352
+
+CVE-2013-4547:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-4547
+
+CVE-2013-5704:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-5704
+
+CVE-2013-6438:
+  link: https://nvd.nist.gov/vuln/detail/cve-2013-6438
+
+CVE-2014-0088:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0088
+
+CVE-2014-0098:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0098
+
+CVE-2014-0117:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0117
+
+CVE-2014-0118:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0118
+
+CVE-2014-0133:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0133
 
 CVE-2014-0160:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2014-0160
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0160
+
+CVE-2014-0226:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0226
+
+CVE-2014-0231:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-0231
+
+CVE-2014-3523:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-3523
+
+CVE-2014-3556:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-3556
+
+CVE-2014-3581:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-3581
+
+CVE-2014-3583:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-3583
+
+CVE-2014-3616:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-3616
+
+CVE-2014-8109:
+  link: https://nvd.nist.gov/vuln/detail/cve-2014-8109
+
+CVE-2015-0228:
+  link: https://nvd.nist.gov/vuln/detail/cve-2015-0228
+
+CVE-2015-0253:
+  link: https://nvd.nist.gov/vuln/detail/cve-2015-0253
+
+CVE-2015-3183:
+  link: https://nvd.nist.gov/vuln/detail/cve-2015-3183
+
+CVE-2015-3185:
+  link: https://nvd.nist.gov/vuln/detail/cve-2015-3185
+
+CVE-2016-0736:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-0736
+
+CVE-2016-0742:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-0742
+
+CVE-2016-0746:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-0746
+
+CVE-2016-0747:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-0747
+
+CVE-2016-1546:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-1546
+
+CVE-2016-2161:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-2161
+
+CVE-2016-4450:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-4450
+
+CVE-2016-4975:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-4975
+
+CVE-2016-4979:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-4979
+
+CVE-2016-8740:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-8740
+
+CVE-2016-8743:
+  link: https://nvd.nist.gov/vuln/detail/cve-2016-8743
+
+CVE-2017-15710:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-15710
+
+CVE-2017-15715:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-15715
+
+CVE-2017-3167:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-3167
+
+CVE-2017-3169:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-3169
+
+CVE-2017-7529:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-7529
+
+CVE-2017-7659:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-7659
+
+CVE-2017-7668:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-7668
+
+CVE-2017-7679:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-7679
+
+CVE-2017-9788:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-9788
+
+CVE-2017-9789:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-9789
+
+CVE-2017-9798:
+  link: https://nvd.nist.gov/vuln/detail/cve-2017-9798
+
+CVE-2018-11763:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-11763
+
+CVE-2018-1283:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1283
+
+CVE-2018-1301:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1301
+
+CVE-2018-1302:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1302
+
+CVE-2018-1303:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1303
+
+CVE-2018-1312:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1312
+
+CVE-2018-1333:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-1333
+
+CVE-2018-16843:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-16843
+
+CVE-2018-16844:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-16844
+
+CVE-2018-16845:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-16845
+
+CVE-2018-17189:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-17189
+
+CVE-2018-17199:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-17199
+
+CVE-2018-8011:
+  link: https://nvd.nist.gov/vuln/detail/cve-2018-8011
+
+CVE-2019-0190:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0190
+
+CVE-2019-0196:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0196
+
+CVE-2019-0197:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0197
+
+CVE-2019-0211:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0211
+
+CVE-2019-0215:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0215
+
+CVE-2019-0217:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0217
+
+CVE-2019-0220:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-0220
+
+CVE-2019-10081:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-10081
+
+CVE-2019-10082:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-10082
+
+CVE-2019-10092:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-10092
+
+CVE-2019-10097:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-10097
+
+CVE-2019-10098:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-10098
+
+CVE-2019-11043:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-11043
+
+CVE-2019-17567:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-17567
+
+CVE-2019-9511:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-9511
+
+CVE-2019-9513:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-9513
+
+CVE-2019-9516:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-9516
+
+CVE-2019-9517:
+  link: https://nvd.nist.gov/vuln/detail/cve-2019-9517
+
+CVE-2020-11984:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-11984
+
+CVE-2020-11985:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-11985
+
+CVE-2020-11993:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-11993
+
+CVE-2020-13938:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-13938
+
+CVE-2020-13950:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-13950
+
+CVE-2020-1927:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-1927
+
+CVE-2020-1934:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-1934
+
+CVE-2020-35452:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-35452
+
+CVE-2020-9490:
+  link: https://nvd.nist.gov/vuln/detail/cve-2020-9490
+
+CVE-2021-23017:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-23017
+
+CVE-2021-26690:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-26690
+
+CVE-2021-26691:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-26691
+
+CVE-2021-30641:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-30641
+
+CVE-2021-31618:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-31618
+
+CVE-2021-33193:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-33193
+
+CVE-2021-34798:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-34798
+
+CVE-2021-36160:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-36160
+
+CVE-2021-39275:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-39275
+
+CVE-2021-40438:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-40438
+
+CVE-2021-41524:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-41524
+
+CVE-2021-41773:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-41773
+
+CVE-2021-42013:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-42013
+
+CVE-2021-44224:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-44224
 
 CVE-2021-44228:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2021-44228
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-44228
+
+CVE-2021-44790:
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-44790
 
 CVE-2021-45046:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2021-45046
+  link: https://nvd.nist.gov/vuln/detail/cve-2021-45046
+
+CVE-2022-22719:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-22719
+
+CVE-2022-22720:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-22720
+
+CVE-2022-22721:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-22721
 
 CVE-2022-22965:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2022-22965
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-22965
+
+CVE-2022-23943:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-23943
+
+CVE-2022-26377:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-26377
+
+CVE-2022-28330:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-28330
+
+CVE-2022-28614:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-28614
+
+CVE-2022-28615:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-28615
+
+CVE-2022-29404:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-29404
+
+CVE-2022-30522:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-30522
+
+CVE-2022-30556:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-30556
+
+CVE-2022-31813:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-31813
+
+CVE-2022-36760:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-36760
+
+CVE-2022-37436:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-37436
+
+CVE-2022-41741:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-41741
+
+CVE-2022-41742:
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-41742
 
 CVE-2022-42889:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2022-42889
+  link: https://nvd.nist.gov/vuln/detail/cve-2022-42889
+
+CVE-2023-0567:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-0567
+
+CVE-2023-0662:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-0662
+
+CVE-2023-25690:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-25690
+
+CVE-2023-27522:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-27522
+
+CVE-2023-31122:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-31122
+
+CVE-2023-3247:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-3247
+
+CVE-2023-3823:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-3823
+
+CVE-2023-3824:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-3824
+
+CVE-2023-38709:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-38709
+
+CVE-2023-43622:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-43622
+
+CVE-2023-45802:
+  link: https://nvd.nist.gov/vuln/detail/cve-2023-45802
+
+CVE-2024-11233:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-11233
+
+CVE-2024-11234:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-11234
+
+CVE-2024-11235:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-11235
+
+CVE-2024-11236:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-11236
+
+CVE-2024-1874:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-1874
+
+CVE-2024-2408:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-2408
+
+CVE-2024-24795:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-24795
+
+CVE-2024-24989:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-24989
+
+CVE-2024-24990:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-24990
+
+CVE-2024-27316:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-27316
+
+CVE-2024-2756:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-2756
+
+CVE-2024-2757:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-2757
+
+CVE-2024-3096:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-3096
+
+CVE-2024-31079:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-31079
+
+CVE-2024-32760:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-32760
+
+CVE-2024-34161:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-34161
+
+CVE-2024-35200:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-35200
+
+CVE-2024-36387:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-36387
+
+CVE-2024-38472:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38472
+
+CVE-2024-38473:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38473
+
+CVE-2024-38474:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38474
+
+CVE-2024-38475:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38475
+
+CVE-2024-38476:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38476
+
+CVE-2024-38477:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-38477
+
+CVE-2024-39573:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-39573
+
+CVE-2024-39884:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-39884
+
+CVE-2024-40725:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-40725
+
+CVE-2024-40898:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-40898
+
+CVE-2024-42516:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-42516
+
+CVE-2024-43204:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-43204
+
+CVE-2024-43394:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-43394
+
+CVE-2024-4577:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-4577
+
+CVE-2024-47252:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-47252
+
+CVE-2024-5458:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-5458
+
+CVE-2024-5585:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-5585
+
+CVE-2024-7347:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-7347
+
+CVE-2024-8925:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-8925
+
+CVE-2024-8926:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-8926
+
+CVE-2024-8927:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-8927
+
+CVE-2024-8929:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-8929
+
+CVE-2024-8932:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-8932
+
+CVE-2024-9026:
+  link: https://nvd.nist.gov/vuln/detail/cve-2024-9026
+
+CVE-2025-1217:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1217
+
+CVE-2025-1218:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1218
+
+CVE-2025-1219:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1219
+
+CVE-2025-1220:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1220
+
+CVE-2025-14177:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-14177
+
+CVE-2025-14178:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-14178
+
+CVE-2025-14179:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-14179
+
+CVE-2025-14180:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-14180
+
+CVE-2025-14181:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-14181
+
+CVE-2025-1734:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1734
+
+CVE-2025-1735:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1735
+
+CVE-2025-1736:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1736
+
+CVE-2025-1861:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-1861
+
+CVE-2025-23048:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-23048
+
+CVE-2025-23419:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-23419
+
+CVE-2025-49630:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-49630
+
+CVE-2025-49812:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-49812
+
+CVE-2025-53020:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-53020
+
+CVE-2025-53859:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-53859
+
+CVE-2025-54090:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-54090
 
 CVE-2025-55182:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2025-55182
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-55182
+
+CVE-2025-55753:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-55753
+
+CVE-2025-58098:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-58098
+
+CVE-2025-59775:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-59775
+
+CVE-2025-6491:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-6491
+
+CVE-2025-65082:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-65082
+
+CVE-2025-66200:
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-66200
 
 CVE-2025-66478:
-  link: https://nvd.nist.gov/vuln/detail/CVE-2025-66478
+  link: https://nvd.nist.gov/vuln/detail/cve-2025-66478
+
+CVE-2026-106023:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-106023
+
+CVE-2026-109163:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-109163
+
+CVE-2026-109618:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-109618
+
+CVE-2026-109619:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-109619
+
+CVE-2026-113425:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-113425
+
+CVE-2026-118899:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-118899
+
+CVE-2026-119618:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-119618
+
+CVE-2026-120967:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-120967
+
+CVE-2026-120993:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-120993
+
+CVE-2026-121810:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-121810
+
+CVE-2026-12184:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-12184
+
+CVE-2026-123007:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-123007
+
+CVE-2026-123633:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-123633
+
+CVE-2026-123634:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-123634
+
+CVE-2026-123640:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-123640
+
+CVE-2026-125283:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-125283
+
+CVE-2026-14355:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-14355
+
+CVE-2026-15176:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-15176
+
+CVE-2026-1642:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-1642
+
+CVE-2026-17543:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-17543
+
+CVE-2026-17544:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-17544
+
+CVE-2026-17545:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-17545
+
+CVE-2026-23918:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-23918
+
+CVE-2026-24072:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-24072
+
+CVE-2026-27651:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-27651
+
+CVE-2026-27654:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-27654
+
+CVE-2026-27784:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-27784
+
+CVE-2026-28753:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-28753
+
+CVE-2026-28755:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-28755
+
+CVE-2026-28780:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-28780
+
+CVE-2026-29167:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-29167
+
+CVE-2026-29168:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-29168
+
+CVE-2026-29169:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-29169
+
+CVE-2026-29170:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-29170
+
+CVE-2026-32647:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-32647
+
+CVE-2026-33006:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-33006
+
+CVE-2026-33007:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-33007
+
+CVE-2026-33523:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-33523
+
+CVE-2026-33857:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-33857
+
+CVE-2026-34032:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-34032
+
+CVE-2026-34059:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-34059
+
+CVE-2026-34355:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-34355
+
+CVE-2026-34356:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-34356
+
+CVE-2026-40460:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-40460
+
+CVE-2026-40701:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-40701
+
+CVE-2026-42055:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42055
+
+CVE-2026-42356:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42356
+
+CVE-2026-42528:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42528
+
+CVE-2026-42530:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42530
+
+CVE-2026-42533:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42533
+
+CVE-2026-42535:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42535
+
+CVE-2026-42536:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42536
+
+CVE-2026-42926:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42926
+
+CVE-2026-42934:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42934
+
+CVE-2026-42945:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42945
+
+CVE-2026-42946:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-42946
+
+CVE-2026-43951:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-43951
+
+CVE-2026-44119:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-44119
+
+CVE-2026-44185:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-44185
+
+CVE-2026-44186:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-44186
+
+CVE-2026-44631:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-44631
+
+CVE-2026-46729:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-46729
+
+CVE-2026-47360:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-47360
+
+CVE-2026-48005:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-48005
+
+CVE-2026-48142:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-48142
+
+CVE-2026-48913:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-48913
+
+CVE-2026-49975:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-49975
+
+CVE-2026-56153:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-56153
+
+CVE-2026-56154:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-56154
+
+CVE-2026-56434:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-56434
+
+CVE-2026-56449:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-56449
+
+CVE-2026-57941:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-57941
+
+CVE-2026-58415:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-58415
+
+CVE-2026-59685:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-59685
+
+CVE-2026-59797:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-59797
+
+CVE-2026-60005:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-60005
+
+CVE-2026-6103:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-6103
+
+CVE-2026-6104:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-6104
+
+CVE-2026-63045:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-63045
+
+CVE-2026-63292:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-63292
+
+CVE-2026-63686:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-63686
+
+CVE-2026-63718:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-63718
+
+CVE-2026-6722:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-6722
+
+CVE-2026-6735:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-6735
+
+CVE-2026-7258:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7258
+
+CVE-2026-7259:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7259
+
+CVE-2026-7260:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7260
+
+CVE-2026-7261:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7261
+
+CVE-2026-7262:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7262
+
+CVE-2026-7263:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7263
+
+CVE-2026-73636:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-73636
+
+CVE-2026-73637:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-73637
+
+CVE-2026-7568:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-7568
+
+CVE-2026-79768:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-79768
+
+CVE-2026-90439:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-90439
+
+CVE-2026-91765:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-91765
+
+CVE-2026-91766:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-91766
+
+CVE-2026-91767:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-91767
+
+CVE-2026-91768:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-91768
+
+CVE-2026-91769:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-91769
+
+CVE-2026-9256:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-9256
+
+CVE-2026-92842:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-92842
+
+CVE-2026-93479:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-93479
+
+CVE-2026-93546:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-93546
+
+CVE-2026-93682:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-93682
+
+CVE-2026-95101:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-95101
+
+CVE-2026-97205:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-97205
+
+CVE-2026-97629:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-97629
 
 CWE-1004:
   link: https://cwe.mitre.org/data/definitions/1004.html
@@ -85,6 +1390,9 @@ CWE-200:
 CWE-201:
   link: https://cwe.mitre.org/data/definitions/201.html
 
+CWE-204:
+  link: https://cwe.mitre.org/data/definitions/204.html
+
 CWE-205:
   link: https://cwe.mitre.org/data/definitions/205.html
 
@@ -136,6 +1444,9 @@ CWE-352:
 CWE-359:
   link: https://cwe.mitre.org/data/definitions/359.html
 
+CWE-384:
+  link: https://cwe.mitre.org/data/definitions/384.html
+
 CWE-425:
   link: https://cwe.mitre.org/data/definitions/425.html
 
@@ -147,6 +1458,9 @@ CWE-436:
 
 CWE-444:
   link: https://cwe.mitre.org/data/definitions/444.html
+
+CWE-451:
+  link: https://cwe.mitre.org/data/definitions/451.html
 
 CWE-472:
   link: https://cwe.mitre.org/data/definitions/472.html
@@ -168,6 +1482,9 @@ CWE-524:
 
 CWE-525:
   link: https://cwe.mitre.org/data/definitions/525.html
+
+CWE-527:
+  link: https://cwe.mitre.org/data/definitions/527.html
 
 CWE-530:
   link: https://cwe.mitre.org/data/definitions/530.html
@@ -208,6 +1525,9 @@ CWE-614:
 CWE-615:
   link: https://cwe.mitre.org/data/definitions/615.html
 
+CWE-639:
+  link: https://cwe.mitre.org/data/definitions/639.html
+
 CWE-642:
   link: https://cwe.mitre.org/data/definitions/642.html
 
@@ -234,6 +1554,12 @@ CWE-79:
 
 CWE-829:
   link: https://cwe.mitre.org/data/definitions/829.html
+
+CWE-89:
+  link: https://cwe.mitre.org/data/definitions/89.html
+
+CWE-90:
+  link: https://cwe.mitre.org/data/definitions/90.html
 
 CWE-91:
   link: https://cwe.mitre.org/data/definitions/91.html
@@ -275,67 +1601,88 @@ OUT_OF_BAND:
   link: https://www.zaproxy.org/docs/desktop/addons/oast-support/
 
 OWASP_2017_A01:
-  link: https://owasp.org/www-project-top-ten/2017/A1_2017-Injection.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A1_2017-Injection.html
 
 OWASP_2017_A02:
-  link: https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A2_2017-Broken_Authentication.html
 
 OWASP_2017_A03:
-  link: https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html
 
 OWASP_2017_A04:
-  link: https://owasp.org/www-project-top-ten/2017/A4_2017-XML_External_Entities_(XXE).html
+  link: https://owasp.github.io/www-project-top-ten/2017/A4_2017-XML_External_Entities_(XXE).html
 
 OWASP_2017_A05:
-  link: https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html
 
 OWASP_2017_A06:
-  link: https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html
 
 OWASP_2017_A07:
-  link: https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html
+  link: https://owasp.github.io/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html
 
 OWASP_2017_A08:
-  link: https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html
 
 OWASP_2017_A09:
-  link: https://owasp.org/www-project-top-ten/2017/A9_2017-Using_Components_with_Known_Vulnerabilities.html
+  link: https://owasp.github.io/www-project-top-ten/2017/A9_2017-Using_Components_with_Known_Vulnerabilities.html
 
 OWASP_2021_A01:
-  link: 
+  link: https://top10.owasp.org/2021/A01_2021-Broken_Access_Control/
 
 OWASP_2021_A02:
-  link: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
+  link: https://top10.owasp.org/2021/A02_2021-Cryptographic_Failures/
 
 OWASP_2021_A03:
-  link: https://owasp.org/Top10/A03_2021-Injection/
+  link: https://top10.owasp.org/2021/A03_2021-Injection/
 
 OWASP_2021_A04:
-  link: https://owasp.org/Top10/A04_2021-Insecure_Design/
+  link: https://top10.owasp.org/2021/A04_2021-Insecure_Design/
 
 OWASP_2021_A05:
-  link: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/
+  link: https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/
 
 OWASP_2021_A06:
-  link: https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/
+  link: https://top10.owasp.org/2021/A06_2021-Vulnerable_and_Outdated_Components/
+
+OWASP_2021_A07:
+  link: https://top10.owasp.org/2021/A07_2021-Identification_and_Authentication_Failures/
 
 OWASP_2021_A08:
-  link: 
+  link: https://top10.owasp.org/2021/A08_2021-Software_and_Data_Integrity_Failures/
 
 OWASP_2021_A10:
-  link: https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
+  link: https://top10.owasp.org/2021/A10_2021-Server-Side_Request_Forgery_(SSRF)/
 
 OWASP_2023_API4:
-  link: https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/
+  link: https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/
 
 OWASP_2025_A01:
-  link: 
+  link: https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/
+
+OWASP_2025_A02:
+  link: https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/
+
+OWASP_2025_A03:
+  link: https://top10.owasp.org/2025/A03_2025-Software_Supply_Chain_Failures/
 
 OWASP_2025_A04:
-  link: https://owasp.org/Top10/2025/A04_2025-Cryptographic_Failures/
+  link: https://top10.owasp.org/2025/A04_2025-Cryptographic_Failures/
 
 OWASP_2025_A05:
-  link: 
+  link: https://top10.owasp.org/2025/A05_2025-Injection/
+
+OWASP_2025_A06:
+  link: https://top10.owasp.org/2025/A06_2025-Insecure_Design/
+
+OWASP_2025_A07:
+  link: https://top10.owasp.org/2025/A07_2025-Authentication_Failures/
+
+OWASP_2025_A08:
+  link: https://top10.owasp.org/2025/A08_2025-Software_or_Data_Integrity_Failures/
+
+OWASP_2025_A10:
+  link: https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/
 
 PCI_DSS:
   link: https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#compliance
@@ -376,132 +1723,144 @@ TEST_TIMING:
 TOOL_PTK:
   link: https://www.zaproxy.org/docs/desktop/addons/owasp-ptk/
 
+TOOL_PTK_ACTIVE_DEFAULT:
+  link: https://www.zaproxy.org/docs/desktop/addons/owasp-ptk/#tool_ptk_active_default
+
+TOOL_PTK_PASSIVE_DEFAULT:
+  link: https://www.zaproxy.org/docs/desktop/addons/owasp-ptk/#tool_ptk_passive_default
+
 WSTG-v42-APIT-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/12-API_Testing/01-Testing_GraphQL
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/12-API_Testing/01-Testing_GraphQL/
 
 WSTG-v42-ATHN-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel/
 
 WSTG-v42-ATHN-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/04-Testing_for_Bypassing_Authentication_Schema
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/04-Testing_for_Bypassing_Authentication_Schema/
 
 WSTG-v42-ATHN-06:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses/
 
 WSTG-v42-ATHZ-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/05-Authorization_Testing/01-Testing_Directory_Traversal_File_Include
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/01-Testing_Directory_Traversal_File_Include/
 
 WSTG-v42-ATHZ-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References/
 
 WSTG-v42-BUSL-09:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/10-Business_Logic_Testing/09-Test_Upload_of_Malicious_Files
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/10-Business_Logic_Testing/09-Test_Upload_of_Malicious_Files/
 
 WSTG-v42-CLNT-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/01-Testing_for_DOM-based_Cross_Site_Scripting
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/01-Testing_for_DOM-based_Cross_Site_Scripting/
 
 WSTG-v42-CLNT-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/02-Testing_for_JavaScript_Execution
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/02-Testing_for_JavaScript_Execution/
 
 WSTG-v42-CLNT-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/04-Testing_for_Client-side_URL_Redirect
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/04-Testing_for_Client-side_URL_Redirect/
 
 WSTG-v42-CLNT-07:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/07-Testing_Cross_Origin_Resource_Sharing
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/07-Testing_Cross_Origin_Resource_Sharing/
 
 WSTG-v42-CLNT-09:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking/
 
 WSTG-v42-CLNT-10:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/10-Testing_WebSockets
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/10-Testing_WebSockets/
+
+WSTG-v42-CLNT-12:
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/12-Testing_Browser_Storage/
 
 WSTG-v42-CONF-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information/
 
 WSTG-v42-CONF-05:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/05-Enumerate_Infrastructure_and_Application_Admin_Interfaces
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/05-Enumerate_Infrastructure_and_Application_Admin_Interfaces/
 
 WSTG-v42-CONF-06:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/06-Test_HTTP_Methods
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/06-Test_HTTP_Methods/
 
 WSTG-v42-CONF-08:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/08-Test_RIA_Cross_Domain_Policy
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/08-Test_RIA_Cross_Domain_Policy/
 
 WSTG-v42-CRYP-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/01-Testing_for_Weak_Transport_Layer_Security
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/01-Testing_for_Weak_Transport_Layer_Security/
 
 WSTG-v42-CRYP-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/02-Testing_for_Padding_Oracle
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/02-Testing_for_Padding_Oracle/
 
 WSTG-v42-CRYP-03:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/03-Testing_for_Sensitive_Information_Sent_via_Unencrypted_Channels
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/03-Testing_for_Sensitive_Information_Sent_via_Unencrypted_Channels/
 
 WSTG-v42-CRYP-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/04-Testing_for_Weak_Encryption
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/04-Testing_for_Weak_Encryption/
 
 WSTG-v42-ERRH-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/01-Testing_For_Improper_Error_Handling
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/01-Testing_For_Improper_Error_Handling/
 
 WSTG-v42-ERRH-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/02-Testing_for_Stack_Traces
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/02-Testing_for_Stack_Traces/
 
 WSTG-v42-IDNT-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account/
 
 WSTG-v42-INFO-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server/
 
 WSTG-v42-INFO-05:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage/
 
 WSTG-v42-INFO-08:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework/
 
 WSTG-v42-INPV-01:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/01-Testing_for_Reflected_Cross_Site_Scripting
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/01-Testing_for_Reflected_Cross_Site_Scripting/
 
 WSTG-v42-INPV-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/02-Testing_for_Stored_Cross_Site_Scripting
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/02-Testing_for_Stored_Cross_Site_Scripting/
 
 WSTG-v42-INPV-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution/
 
 WSTG-v42-INPV-05:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05-Testing_for_SQL_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05-Testing_for_SQL_Injection/
 
 WSTG-v42-INPV-06:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/06-Testing_for_LDAP_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/06-Testing_for_LDAP_Injection/
 
 WSTG-v42-INPV-07:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/07-Testing_for_XML_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/07-Testing_for_XML_Injection/
 
 WSTG-v42-INPV-09:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/09-Testing_for_XPath_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/09-Testing_for_XPath_Injection/
 
 WSTG-v42-INPV-11:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11-Testing_for_Code_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11-Testing_for_Code_Injection/
 
 WSTG-v42-INPV-12:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/12-Testing_for_Command_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/12-Testing_for_Command_Injection/
 
 WSTG-v42-INPV-15:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/15-Testing_for_HTTP_Splitting_Smuggling
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/15-Testing_for_HTTP_Splitting_Smuggling/
 
 WSTG-v42-INPV-18:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/18-Testing_for_Server-side_Template_Injection
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/18-Testing_for_Server-side_Template_Injection/
 
 WSTG-v42-INPV-19:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/19-Testing_for_Server-Side_Request_Forgery
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/19-Testing_for_Server-Side_Request_Forgery/
+
+WSTG-v42-SESS-01:
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/01-Testing_for_Session_Management_Schema/
 
 WSTG-v42-SESS-02:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes/
 
 WSTG-v42-SESS-03:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/03-Testing_for_Session_Fixation
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/03-Testing_for_Session_Fixation/
 
 WSTG-v42-SESS-04:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/04-Testing_for_Exposed_Session_Variables
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/04-Testing_for_Exposed_Session_Variables/
 
 WSTG-v42-SESS-05:
-  link: https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery
+  link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery/
 
